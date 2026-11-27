@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>严泽宇｜机器人学习与操作</title><meta name="description" content="严泽宇，上海交通大学人工智能学院 AI 算法工程师，研究机器人学习、力觉感知与世界动作模型。"><meta name="theme-color" content="#f6f6ef">
+<link rel="icon" href="assets/zeyu-yan.jpg" type="image/jpeg">
+<link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body id="top"><a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><div class="wrap navbar">
+<a class="brand" href="#top" aria-label="严泽宇，首页"><span class="brand-mark" aria-hidden="true">zy.</span><span class="brand-name">严泽宇</span></a>
+<nav class="main-nav" aria-label="主导航"><a href="#research">研究成果</a><a href="#experience">工作经历</a><a href="#contact">联系</a></nav>
+<a class="link-lang" lang="en" hreflang="en" href="index.html">English</a>
+</div></header>
+<main id="main"><div class="wrap">
+<section class="hero" aria-labelledby="name"><div class="hero-copy">
+<div class="identity"><img class="portrait" src="assets/zeyu-yan.jpg" width="54" height="54" alt="严泽宇肖像"><div class="identity-text"><strong>AI 算法工程师</strong><small>上海交通大学人工智能学院</small></div></div>
+<h1 id="name">严泽宇</h1><p class="hero-intro">我研究机器人如何结合视觉与力觉操纵物体。在上海交大，我训练世界动作模型，用示教和人工纠正微调策略，再让机械臂在真实任务中验证效果。</p>
+<div class="actions"><a class="btn primary" href="assets/Zeyu_Yan_Resume.pdf">查看英文简历</a><a class="btn secondary" href="https://github.com/CQUwilliam">GitHub</a></div>
+</div><figure class="hero-media"><div class="media-frame"><img src="assets/fawam-whiteboard.webp" width="1665" height="1235" fetchpriority="high" alt="FAWAM 实验中，Franka 夹爪将擦块压在倾斜的白板上。"></div><figcaption><span>FAWAM · 擦白板</span><a class="demo-trigger" href="assets/board-wipe.mp4" data-open-demo><b aria-hidden="true">▶</b> 播放演示</a></figcaption></figure>
+</section>
+<section class="section" id="research" aria-labelledby="research-heading">
+<div class="section-head"><h2 id="research-heading">代表性研究</h2></div>
+<article class="feature"><div class="feature-copy"><div class="meta">CoRL 2026 <span>·</span> 共同第一作者</div><h3>FAWAM</h3>
+<p class="feature-title">用于闭环接触操作的力觉世界动作模型</p>
+<p>FAWAM 利用三路相机图像、腕部力与力矩和机器人状态来指导操作。我构建训练流程，用示教和人工纠正数据微调策略，并在 Franka FR3 上完成真机评测。</p>
+<div class="text-links"><a href="https://fawam.github.io/">项目主页</a><a href="https://arxiv.org/abs/2606.08555">论文</a><a href="https://github.com/HaotianHehaha/FAWAM">代码</a></div></div>
+<div class="result-box"><div class="result-head">真机成功次数</div><div class="result-row"><span>FAWAM</span><strong>68 / 80</strong><div class="track"><i style="--value:85%;width:85%"></i></div></div><div class="result-row"><span>ForceVLA</span><strong>51 / 80</strong><div class="track"><i style="--value:63.75%;width:63.75%"></i></div></div><div class="result-row"><span>TA-VLA</span><strong>51 / 80</strong><div class="track"><i style="--value:63.75%;width:63.75%"></i></div></div><p class="result-foot">四项任务：擦白板、削黄瓜、翻转盒子、擦花瓶。每种策略各测试 80 次。</p></div>
+</article><article class="paper-row"><div class="paper-venue"><strong>CVPR 在投</strong><span>合著者</span></div><div class="paper-copy"><h3>CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models</h3></div><div class="text-links"><a href="https://openreview.net/forum?id=586KPupQ3m">OpenReview</a></div></article><article class="paper-row"><div class="paper-venue"><strong>Biomimetics</strong><span>2024–2025</span></div><div class="paper-copy"><h3>从示教中学习</h3><p>两篇论文分别研究面向示教学习的元学习方法，以及用于机器人操作的多视角特征融合。</p></div><div class="text-links"><a href="https://doi.org/10.3390/biomimetics10020103">2025 · 第一作者</a><a href="https://doi.org/10.3390/biomimetics9110712">2024 · 合著者</a></div></article></section>
+<section class="section" id="experience" aria-labelledby="exp-heading"><div class="section-head"><h2 id="exp-heading">工作经历</h2></div><article class="job-row"><div class="job-date">2025.12 至今</div><div class="job-detail"><h3>上海交通大学人工智能学院</h3><div class="role">AI 算法工程师</div><p>搭建力觉操作策略的训练与评测流程，并将 ForceWM 的训练和推理接入 CoreLab。开发 Linux 采集工具，以约 91 Hz 的频率记录单个指尖上 239 个感知点的三轴力。</p></div></article><article class="job-row"><div class="job-date">2025.10 – 2025.12</div><div class="job-detail"><h3>华为技术有限公司</h3><div class="role">AI 算法工程师</div><p>开发与验证了 100 多个 AI 推理算子，涵盖注意力、归一化与线性映射，并参与 C++ 软件开发和模型部署流程测试。</p></div></article><article class="job-row"><div class="job-date">2024.06 – 2024.08</div><div class="job-detail"><h3>智元机器人</h3><div class="role">AI 算法工程师 · 实习</div><p>修改 VLA 模型架构，开展多卡分布式训练，评测并优化基于世界模型的 VLA 策略。在 ALOHA 上采集双臂示教数据，并在机械臂上测试 ACT 与 OpenVLA。</p></div></article></section>
+<section class="section education" id="education" aria-labelledby="edu-heading"><div class="section-head"><h2 id="edu-heading">教育背景</h2></div><div class="job-row education-row"><div class="job-date">2022–2025</div><div class="job-detail"><h3>复旦大学</h3><div class="role">机械工程硕士</div></div></div><div class="job-row education-row"><div class="job-date">2016–2020</div><div class="job-detail"><h3>重庆大学</h3><div class="role">机械电子工程学士</div></div></div></section>
+</div></main>
+<footer class="contact" id="contact"><div class="wrap"><div class="contact-body"><h2>联系</h2><p>欢迎通过邮件交流机器人学习研究与算法工程岗位。现居上海。</p><div class="text-links"><a href="mailto:sjtu0083263@sjtu.edu.cn">sjtu0083263@sjtu.edu.cn</a><a href="https://github.com/CQUwilliam">GitHub</a></div></div><div class="footline"><span>严泽宇</span><span>中国 · 上海</span></div></div></footer>
+<dialog class="demo-dialog" aria-labelledby="demo-title"><div class="dialog-head"><h2 id="demo-title">FAWAM 真机演示</h2><button class="close-dialog" type="button" aria-label="关闭演示">×</button></div>
+<video controls playsinline preload="none" poster="assets/fawam-whiteboard.webp" aria-label="机械臂操作演示"></video>
+<div class="demo-switch" role="group" aria-label="选择演示"><button type="button" data-clip="board-wipe" data-poster="fawam-whiteboard" aria-pressed="true">擦白板</button><button type="button" data-clip="box-pivot" data-poster="fawam-pivot-box" aria-pressed="false">翻转盒子</button></div>
+<p class="demo-source"><a href="https://fawam.github.io/">原项目与更多演示</a></p></dialog>
+</body></html>

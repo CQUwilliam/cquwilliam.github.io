@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeyu Yan | Robot Learning and Manipulation</title><meta name="description" content="Zeyu Yan, AI Algorithm Engineer at Shanghai Jiao Tong University. Research on robot learning, force sensing and world action models."><meta name="theme-color" content="#f6f6ef">
+<link rel="icon" href="assets/zeyu-yan.jpg" type="image/jpeg">
+<link rel="alternate" hreflang="en" href="index.html"><link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body id="top"><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap navbar">
+<a class="brand" href="#top" aria-label="Zeyu Yan, home"><span class="brand-mark" aria-hidden="true">zy.</span><span class="brand-name">Zeyu Yan</span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="link-lang" lang="zh-CN" hreflang="zh-CN" href="zh.html">中文</a>
+</div></header>
+<main id="main"><div class="wrap">
+<section class="hero" aria-labelledby="name"><div class="hero-copy">
+<div class="identity"><img class="portrait" src="assets/zeyu-yan.jpg" width="54" height="54" alt="Portrait of Zeyu Yan"><div class="identity-text"><strong>AI Algorithm Engineer</strong><small>Shanghai Jiao Tong University</small></div></div>
+<h1 id="name">Zeyu Yan</h1><p class="hero-intro">I train robots to manipulate objects using vision and force. My work combines world action models, imitation learning and experiments on real robot arms.</p>
+<div class="actions"><a class="btn primary" href="assets/Zeyu_Yan_Resume.pdf">View résumé</a><a class="btn secondary" href="https://github.com/CQUwilliam">GitHub</a></div>
+</div><figure class="hero-media"><div class="media-frame"><img src="assets/fawam-whiteboard.webp" width="1665" height="1235" fetchpriority="high" alt="A Franka gripper presses an eraser against an inclined whiteboard during a FAWAM experiment."></div><figcaption><span>FAWAM · Board wiping</span><a class="demo-trigger" href="assets/board-wipe.mp4" data-open-demo><b aria-hidden="true">▶</b> Watch demo</a></figcaption></figure>
+</section>
+<section class="section" id="research" aria-labelledby="research-heading">
+<div class="section-head"><h2 id="research-heading">Selected research</h2></div>
+<article class="feature"><div class="feature-copy"><div class="meta">CoRL 2026 <span>·</span> Co-first author</div><h3>FAWAM</h3>
+<p class="feature-title">Force-Aware World Action Models for Closed-Loop Contact-Rich Manipulation</p>
+<p>FAWAM uses three camera views, wrist force and torque, and robot state to guide a manipulation policy. I built the training pipeline, fine-tuned the policy on demonstrations and human corrections, and tested it on a Franka FR3.</p>
+<div class="text-links"><a href="https://fawam.github.io/">Project website</a><a href="https://arxiv.org/abs/2606.08555">Paper</a><a href="https://github.com/HaotianHehaha/FAWAM">Code</a></div></div>
+<div class="result-box"><div class="result-head">Successful real-robot trials</div><div class="result-row"><span>FAWAM</span><strong>68 / 80</strong><div class="track"><i style="--value:85%;width:85%"></i></div></div><div class="result-row"><span>ForceVLA</span><strong>51 / 80</strong><div class="track"><i style="--value:63.75%;width:63.75%"></i></div></div><div class="result-row"><span>TA-VLA</span><strong>51 / 80</strong><div class="track"><i style="--value:63.75%;width:63.75%"></i></div></div><p class="result-foot">Four tasks: wiping a board, peeling a cucumber, pivoting a box and wiping a vase. Each policy ran 80 trials.</p></div>
+</article><article class="paper-row"><div class="paper-venue"><strong>Under review at CVPR</strong><span>co-author</span></div><div class="paper-copy"><h3>CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models</h3></div><div class="text-links"><a href="https://openreview.net/forum?id=586KPupQ3m">OpenReview</a></div></article><article class="paper-row"><div class="paper-venue"><strong>Biomimetics</strong><span>2024–2025</span></div><div class="paper-copy"><h3>Learning from demonstrations</h3><p>Two papers on imitation learning and multi-view feature fusion for robot manipulation.</p></div><div class="text-links"><a href="https://doi.org/10.3390/biomimetics10020103">2025 · First author</a><a href="https://doi.org/10.3390/biomimetics9110712">2024 · Co-author</a></div></article></section>
+<section class="section" id="experience" aria-labelledby="exp-heading"><div class="section-head"><h2 id="exp-heading">Experience</h2></div><article class="job-row"><div class="job-date">Dec 2025 – Present</div><div class="job-detail"><h3>Shanghai Jiao Tong University</h3><div class="role">AI Algorithm Engineer · School of Artificial Intelligence</div><p>Built training and evaluation pipelines for force-aware manipulation and integrated ForceWM training and inference into CoreLab. Developed a Linux tool that captured three-axis force at 239 sensing points on a single fingertip at about 91 Hz.</p></div></article><article class="job-row"><div class="job-date">Oct – Dec 2025</div><div class="job-detail"><h3>Huawei Technologies</h3><div class="role">AI Algorithm Engineer</div><p>Developed and validated over 100 AI inference operators, including attention, normalization and linear projections. Wrote C++ software and tested the model deployment workflow.</p></div></article><article class="job-row"><div class="job-date">Jun – Aug 2024</div><div class="job-detail"><h3>AgiBot</h3><div class="role">AI Algorithm Engineer · Internship</div><p>Modified vision-language-action architectures, ran multi-GPU distributed training and evaluated world-model-based VLA policies. Tested ACT and OpenVLA on robot arms and collected bimanual demonstrations on ALOHA.</p></div></article></section>
+<section class="section education" id="education" aria-labelledby="edu-heading"><div class="section-head"><h2 id="edu-heading">Education</h2></div><div class="job-row education-row"><div class="job-date">2022–2025</div><div class="job-detail"><h3>Fudan University</h3><div class="role">Master’s degree in Mechanical Engineering</div></div></div><div class="job-row education-row"><div class="job-date">2016–2020</div><div class="job-detail"><h3>Chongqing University</h3><div class="role">Bachelor’s degree in Mechatronic Engineering</div></div></div></section>
+</div></main>
+<footer class="contact" id="contact"><div class="wrap"><div class="contact-body"><h2>Contact</h2><p>For robot learning research and engineering opportunities, email me in Shanghai.</p><div class="text-links"><a href="mailto:sjtu0083263@sjtu.edu.cn">sjtu0083263@sjtu.edu.cn</a><a href="https://github.com/CQUwilliam">GitHub</a></div></div><div class="footline"><span>Zeyu Yan</span><span>Shanghai, China</span></div></div></footer>
+<dialog class="demo-dialog" aria-labelledby="demo-title"><div class="dialog-head"><h2 id="demo-title">FAWAM on the Franka FR3</h2><button class="close-dialog" type="button" aria-label="Close demo">×</button></div>
+<video controls playsinline preload="none" poster="assets/fawam-whiteboard.webp" aria-label="Robot manipulation demo"></video>
+<div class="demo-switch" role="group" aria-label="Choose a demo"><button type="button" data-clip="board-wipe" data-poster="fawam-whiteboard" aria-pressed="true">Board wiping</button><button type="button" data-clip="box-pivot" data-poster="fawam-pivot-box" aria-pressed="false">Box pivot</button></div>
+<p class="demo-source"><a href="https://fawam.github.io/">Original project and demonstrations</a></p></dialog>
+</body></html>
